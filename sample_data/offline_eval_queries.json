@@ -1,0 +1,43 @@
+{
+  "k": 3,
+  "cases": [
+    {
+      "query_id": "E-01",
+      "ranked_ids": ["VINYL_ESTER_COLD", "EPOXY_HYBRID_STD", "URETHANE_FAST"],
+      "relevant_ids": ["VINYL_ESTER_COLD", "URETHANE_FAST"],
+      "predicted_probs": [0.78, 0.14, 0.08]
+    },
+    {
+      "query_id": "E-02",
+      "ranked_ids": ["EPOXY_HYBRID_STD", "VINYL_ESTER_COLD", "POLYESTER_WEAK"],
+      "relevant_ids": ["EPOXY_HYBRID_STD"],
+      "predicted_probs": [0.85, 0.10, 0.05]
+    },
+    {
+      "query_id": "E-03-EMPTY-REL",
+      "ranked_ids": ["VINYL_ESTER_COLD", "EPOXY_HYBRID_STD"],
+      "relevant_ids": [],
+      "predicted_probs": [0.60, 0.40]
+    },
+    {
+      "query_id": "E-04-EMPTY-PRED",
+      "ranked_ids": [],
+      "relevant_ids": ["VINYL_ESTER_COLD"],
+      "predicted_probs": []
+    }
+  ],
+  "all_negative_bucket": [
+    {
+      "query_id": "NEG-01",
+      "ranked_ids": ["POLYESTER_WEAK", "VINYL_ESTER_COLD"],
+      "relevant_ids": [],
+      "predicted_probs": [0.51, 0.49]
+    },
+    {
+      "query_id": "NEG-02",
+      "ranked_ids": ["EPOXY_HYBRID_STD"],
+      "relevant_ids": [],
+      "predicted_probs": [0.92]
+    }
+  ]
+}

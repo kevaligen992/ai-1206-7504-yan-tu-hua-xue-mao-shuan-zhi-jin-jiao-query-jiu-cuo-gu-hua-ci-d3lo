@@ -1,0 +1,15 @@
+[build-system]
+requires = []
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anchor_resin_query"
+version = "0.1.0"
+description = "Geotechnical chemical anchor and rebar adhesive query rewrite, curing lexicon rollout, and wet-borehole compatibility engine"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

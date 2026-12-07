@@ -1,0 +1,85 @@
+{
+  "edition_id": "cure-lexicon-v2026.12",
+  "effective_start_utc": "2026-11-01T00:00:00Z",
+  "effective_end_utc": "2027-04-01T00:00:00Z",
+  "typo_corrections": {
+    "锚全": "锚栓",
+    "植筋交": "植筋胶",
+    "乙烯机": "乙烯基",
+    "环氧树脂交": "环氧树脂胶",
+    "不饱合": "不饱和",
+    "触便": "触变"
+  },
+  "alias_nodes": {
+    "玻璃管药水": {"canonical": "玻璃管装化学锚栓药剂", "chemistry": "VINYL_ESTER", "bond_mpa": 22.8},
+    "玻璃管胶": {"canonical": "玻璃管装化学锚栓药剂", "chemistry": "VINYL_ESTER", "bond_mpa": 22.8},
+    "玻璃管装化学锚栓药剂": {"canonical": "玻璃管装化学锚栓药剂", "chemistry": "VINYL_ESTER", "bond_mpa": 22.8},
+    "低味环氧乙烯基酯锚固胶": {"canonical": "低味环氧乙烯基酯锚固胶", "chemistry": "VINYL_ESTER", "bond_mpa": 22.8},
+    "低温环氧乙烯基酯植筋胶": {"canonical": "低温环氧乙烯基酯植筋胶", "chemistry": "VINYL_ESTER", "bond_mpa": 23.4},
+    "负温胶": {"canonical": "低温环氧乙烯基酯植筋胶", "chemistry": "VINYL_ESTER", "bond_mpa": 23.4},
+    "冬施胶": {"canonical": "低温环氧乙烯基酯植筋胶", "chemistry": "VINYL_ESTER", "bond_mpa": 23.4},
+    "湿孔胶": {"canonical": "耐水潮湿钻孔环氧乙烯基胶", "chemistry": "VINYL_ESTER", "bond_mpa": 22.8},
+    "带水作业胶": {"canonical": "耐水潮湿钻孔环氧乙烯基胶", "chemistry": "VINYL_ESTER", "bond_mpa": 22.8},
+    "耐水潮湿钻孔环氧乙烯基胶": {"canonical": "耐水潮湿钻孔环氧乙烯基胶", "chemistry": "VINYL_ESTER", "bond_mpa": 22.8},
+    "大红管": {"canonical": "双组分注射式改性环氧植筋胶", "chemistry": "EPOXY_HYBRID", "bond_mpa": 25.5},
+    "双管胶": {"canonical": "双组分注射式改性环氧植筋胶", "chemistry": "EPOXY_HYBRID", "bond_mpa": 25.5},
+    "双组分注射式改性环氧植筋胶": {"canonical": "双组分注射式改性环氧植筋胶", "chemistry": "EPOXY_HYBRID", "bond_mpa": 25.5},
+    "耐候结构胶": {"canonical": "双组分注射式改性环氧植筋胶", "chemistry": "EPOXY_HYBRID", "bond_mpa": 25.5},
+    "防流挂": {"canonical": "触变型顶孔抗垂流锚固胶", "chemistry": "URETHANE_METHACRYLATE", "bond_mpa": 20.5},
+    "顶板胶": {"canonical": "触变型顶孔抗垂流锚固胶", "chemistry": "URETHANE_METHACRYLATE", "bond_mpa": 20.5},
+    "触变型顶孔抗垂流锚固胶": {"canonical": "触变型顶孔抗垂流锚固胶", "chemistry": "URETHANE_METHACRYLATE", "bond_mpa": 20.5},
+    "快干黄胶": {"canonical": "普通不饱和聚酯非结构锚固胶", "chemistry": "UNSATURATED_POLYESTER", "bond_mpa": 11.2},
+    "普通聚酯胶": {"canonical": "普通不饱和聚酯非结构锚固胶", "chemistry": "UNSATURATED_POLYESTER", "bond_mpa": 11.2},
+    "普通不饱和聚酯非结构锚固胶": {"canonical": "普通不饱和聚酯非结构锚固胶", "chemistry": "UNSATURATED_POLYESTER", "bond_mpa": 11.2}
+  },
+  "alias_edges": [
+    {"src": "玻璃管药水", "dst": "玻璃管胶", "log_prob": -0.25},
+    {"src": "玻璃管胶", "dst": "玻璃管装化学锚栓药剂", "log_prob": -0.18},
+    {"src": "玻璃管装化学锚栓药剂", "dst": "低味环氧乙烯基酯锚固胶", "log_prob": -0.22},
+    {"src": "负温胶", "dst": "冬施胶", "log_prob": -0.20},
+    {"src": "冬施胶", "dst": "低温环氧乙烯基酯植筋胶", "log_prob": -0.15},
+    {"src": "湿孔胶", "dst": "带水作业胶", "log_prob": -0.22},
+    {"src": "带水作业胶", "dst": "耐水潮湿钻孔环氧乙烯基胶", "log_prob": -0.16},
+    {"src": "大红管", "dst": "双管胶", "log_prob": -0.20},
+    {"src": "双管胶", "dst": "双组分注射式改性环氧植筋胶", "log_prob": -0.15},
+    {"src": "双组分注射式改性环氧植筋胶", "dst": "耐候结构胶", "log_prob": -0.35},
+    {"src": "耐候结构胶", "dst": "双组分注射式改性环氧植筋胶", "log_prob": -0.35},
+    {"src": "双组分注射式改性环氧植筋胶", "dst": "普通聚酯胶", "log_prob": -0.12},
+    {"src": "防流挂", "dst": "顶板胶", "log_prob": -0.24},
+    {"src": "顶板胶", "dst": "触变型顶孔抗垂流锚固胶", "log_prob": -0.18},
+    {"src": "快干黄胶", "dst": "普通聚酯胶", "log_prob": -0.20},
+    {"src": "普通聚酯胶", "dst": "普通不饱和聚酯非结构锚固胶", "log_prob": -0.15}
+  ],
+  "cure_curves_minutes": {
+    "VINYL_ESTER": {
+      "-10": {"gel": 45.0, "cure": 240.0},
+      "-5": {"gel": 25.0, "cure": 150.0},
+      "0": {"gel": 18.0, "cure": 90.0},
+      "5": {"gel": 12.0, "cure": 60.0},
+      "10": {"gel": 8.0, "cure": 45.0},
+      "20": {"gel": 5.0, "cure": 30.0},
+      "30": {"gel": 3.0, "cure": 20.0},
+      "40": {"gel": 2.0, "cure": 15.0}
+    },
+    "EPOXY_HYBRID": {
+      "-10": {"gel": 180.0, "cure": 1440.0},
+      "-5": {"gel": 120.0, "cure": 960.0},
+      "0": {"gel": 75.0, "cure": 600.0},
+      "5": {"gel": 45.0, "cure": 360.0},
+      "10": {"gel": 28.0, "cure": 240.0},
+      "20": {"gel": 14.0, "cure": 120.0},
+      "30": {"gel": 8.0, "cure": 75.0},
+      "40": {"gel": 5.0, "cure": 45.0}
+    },
+    "URETHANE_METHACRYLATE": {
+      "-10": {"gel": 35.0, "cure": 180.0},
+      "-5": {"gel": 20.0, "cure": 120.0},
+      "0": {"gel": 14.0, "cure": 75.0},
+      "5": {"gel": 9.0, "cure": 50.0},
+      "10": {"gel": 6.0, "cure": 35.0},
+      "20": {"gel": 4.0, "cure": 25.0},
+      "30": {"gel": 2.5, "cure": 18.0},
+      "40": {"gel": 1.8, "cure": 12.0}
+    }
+  }
+}

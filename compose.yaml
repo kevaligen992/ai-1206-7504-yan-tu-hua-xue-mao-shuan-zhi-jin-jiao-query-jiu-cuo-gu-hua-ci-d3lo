@@ -1,0 +1,15 @@
+services:
+  anchor-resin-query:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "20004:8000"
+    environment:
+      ANCHOR_HOST: "0.0.0.0"
+      ANCHOR_PORT: "8000"
+      ANCHOR_DB_PATH: "/tmp/anchor_resin_query/lexicon.sqlite"
+      ANCHOR_POLICY_PATH: "/app/configs/anchor_policy.json"
+      ANCHOR_SEED_PATH: "/app/configs/mortar_seed.json"
+      ANCHOR_RECEIPT_EXPORT: "/tmp/anchor_resin_query/receipts_export.json"
+    restart: unless-stopped

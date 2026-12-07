@@ -1,0 +1,32 @@
+{
+  "editions": [
+    {
+      "edition_id": "cure-lexicon-v2026.10",
+      "version": 1,
+      "effective_start": "2026-10-01T00:00:00+08:00",
+      "effective_end": "2026-11-01T00:00:00+08:00",
+      "notes": "秋施常规环氧锚固基线版"
+    },
+    {
+      "edition_id": "cure-lexicon-v2026.12",
+      "version": 2,
+      "effective_start": "2026-11-01T00:00:00+08:00",
+      "effective_end": "2027-04-01T00:00:00+08:00",
+      "notes": "冬季低温固化与潮湿钻孔阻断正式版"
+    },
+    {
+      "edition_id": "cure-lexicon-v2026.12-overlap-test",
+      "version": 3,
+      "effective_start": "2026-12-01T00:00:00Z",
+      "effective_end": "2027-01-15T00:00:00Z",
+      "notes": "用于检测跨时区生效窗口重叠冲突的测试修订版"
+    }
+  ],
+  "cyclic_alias_patch": [
+    {"src": "玻璃管胶", "dst": "玻璃管胶", "log_prob": -0.05},
+    {"src": "环氧改性胶", "dst": "耐候结构胶", "log_prob": -0.25},
+    {"src": "耐候结构胶", "dst": "双组分环氧胶", "log_prob": -0.20},
+    {"src": "双组分环氧胶", "dst": "环氧改性胶", "log_prob": -0.30},
+    {"src": "双组分环氧胶", "dst": "普通聚酯胶", "log_prob": -0.10}
+  ]
+}

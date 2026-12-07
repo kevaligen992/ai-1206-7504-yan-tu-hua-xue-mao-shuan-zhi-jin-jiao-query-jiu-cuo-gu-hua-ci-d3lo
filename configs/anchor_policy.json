@@ -1,0 +1,62 @@
+{
+  "policy_id": "anchor-resin-policy-2026-winter",
+  "temperature_range_c": {
+    "min": -10.0,
+    "max": 40.0
+  },
+  "anchor_diameters_mm": [8, 10, 12, 14, 16, 18, 20, 22, 24, 25, 28, 30, 32, 36],
+  "beam_search": {
+    "beam_width": 4,
+    "max_depth": 4,
+    "length_alpha": 0.7,
+    "no_repeat_ngram_size": 1,
+    "min_structural_bond_mpa": 18.0
+  },
+  "calibration": {
+    "default_temperature": 1.35,
+    "helmholtz_energy_threshold": -1.25,
+    "min_calibrated_confidence": 0.42
+  },
+  "chemistry_rules": {
+    "EPOXY_HYBRID": {
+      "label": "改性环氧结构植筋胶",
+      "min_temp_c": -5.0,
+      "max_temp_c": 40.0,
+      "bond_strength_mpa": 25.5,
+      "allows_wet_bore": true,
+      "allows_flooded_hole": false,
+      "allows_overhead": true,
+      "structural_grade": true
+    },
+    "VINYL_ESTER": {
+      "label": "低味环氧乙烯基酯锚固胶",
+      "min_temp_c": -10.0,
+      "max_temp_c": 40.0,
+      "bond_strength_mpa": 22.8,
+      "allows_wet_bore": true,
+      "allows_flooded_hole": true,
+      "allows_overhead": true,
+      "structural_grade": true
+    },
+    "URETHANE_METHACRYLATE": {
+      "label": "触变型聚氨酯甲基丙烯酸酯胶",
+      "min_temp_c": -10.0,
+      "max_temp_c": 35.0,
+      "bond_strength_mpa": 20.5,
+      "allows_wet_bore": true,
+      "allows_flooded_hole": false,
+      "allows_overhead": true,
+      "structural_grade": true
+    },
+    "UNSATURATED_POLYESTER": {
+      "label": "普通不饱和聚酯非结构锚固胶",
+      "min_temp_c": 5.0,
+      "max_temp_c": 35.0,
+      "bond_strength_mpa": 11.2,
+      "allows_wet_bore": false,
+      "allows_flooded_hole": false,
+      "allows_overhead": false,
+      "structural_grade": false
+    }
+  }
+}

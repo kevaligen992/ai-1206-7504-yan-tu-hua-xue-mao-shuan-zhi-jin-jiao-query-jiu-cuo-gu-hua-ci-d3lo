@@ -1,0 +1,50 @@
+[
+  {
+    "query_id": "Q-01-WINTER-WET",
+    "raw_query": "\ufeffＭ１６\u200b 湿孔 玻璃管胶 －５℃ 28kN 🔩",
+    "borehole_state": "wet",
+    "orientation": "horizontal",
+    "timestamp": "2026-12-05T09:30:00+08:00",
+    "logits": [6.4, 4.1, 2.3, -1.8]
+  },
+  {
+    "query_id": "Q-02-TYPO-EPOXY",
+    "raw_query": "φ20 大红管 植筋交 +10℃ 45kN",
+    "borehole_state": "dry",
+    "orientation": "downward",
+    "timestamp": "2026-12-05T02:00:00Z",
+    "logits": [7.2, 5.0, 1.9, -2.4]
+  },
+  {
+    "query_id": "Q-03-FLOODED-BLOCK",
+    "raw_query": "M24 积水孔 普通聚酯胶 零下8度 60kN",
+    "borehole_state": "flooded",
+    "orientation": "downward",
+    "timestamp": "2026-12-05T10:15:00+08:00",
+    "logits": [5.5, 3.2, 1.0, -0.8]
+  },
+  {
+    "query_id": "Q-04-OVERHEAD-COLD",
+    "raw_query": "Ｍ１２\u200d 顶板胶 防流挂 32℉ 18.5kN",
+    "borehole_state": "wet",
+    "orientation": "overhead",
+    "timestamp": "2026-12-05T14:00:00+08:00",
+    "logits": [5.8, 4.4, 2.7, -1.2]
+  },
+  {
+    "query_id": "Q-05-EXTREME-LOGITS",
+    "raw_query": "HRB400-25 冬施胶 乙烯机 －１０℃ 72kN",
+    "borehole_state": "flooded",
+    "orientation": "horizontal",
+    "timestamp": "2026-12-05T18:00:00+08:00",
+    "logits": [500.0, 498.5, -500.0, 120.0]
+  },
+  {
+    "query_id": "Q-06-OOD-PLUMBING",
+    "raw_query": "PVC排水管胶水 卫生间瓷砖美缝剂 🧱",
+    "borehole_state": "dry",
+    "orientation": "downward",
+    "timestamp": "2026-12-05T19:00:00+08:00",
+    "logits": [-4.5, -4.8, -5.2, -5.9]
+  }
+]
